@@ -1,0 +1,9 @@
+gene	n	spearman_samples	pearson_samples	spearman_organ_means	top_organ_new	top_organ_old	median_reads_new
+Slfn1	80	0.813	0.898	0.955	Spl	Spl	3.0985
+Slfn2	80	0.948	0.943	1.0	Spl	Spl	66.5335
+Slfn3	80	0.537	0.698	0.58	Thm	Thm	10.4875
+Slfn4	80	0.945	0.894	0.936	Spl	Spl	109.8785
+Slfn5	80	0.878	0.922	0.964	Lng	Spl	321.554
+Slfn9	80	0.896	0.897	0.991	Spl	Spl	167.977
+Slfn14	80	0.638	0.987	0.786	Spl	Spl	0.0
+Slfnl1	80	0.569	0.711	0.655	Tst	Tst	5.0
