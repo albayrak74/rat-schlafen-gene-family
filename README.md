@@ -1,6 +1,8 @@
-# Comparative genomic and cross-dataset transcriptomic analysis of the rat Schlafen gene family in aging and inflammation
+# Computational reanalysis of the rat Schlafen gene family
 
-Analysis code, derived results and figures for the manuscript by İrem Alkan and Mehmet Albayrak (submitted to *Gene*).
+Analysis code, derived results and figures for the manuscript by İrem Alkan and Mehmet Albayrak: *Computational reanalysis of the rat Schlafen gene family: corrected nomenclature, a jawed-vertebrate phylogeny and cell-type-dependent interferon induction*.
+
+The November 2026 revision added three folders (`vertebrate_phylogeny/`, `requantification/`, `probe_mapping/`); they are described in the section *Revision (November 2026)* below. The machine-learning scripts (`c3_ml.py`, `c4_age_ml.py`) belong to an earlier version of the manuscript and are not used in the current one.
 
 Corresponding author: Mehmet Albayrak, Isparta University of Applied Sciences (mehmetalbayrak@isparta.edu.tr).
 
@@ -51,6 +53,16 @@ Phylogeny: `mafft --localpair --maxiterate 1000` on `phylogeny/slfn.fa`, trimmin
 ## Software versions
 
 Python 3.13; pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0, scikit-learn 1.9.1, shap 0.54.1, PyDESeq2 0.5.4, Biopython 1.88, PyHMMER 0.12.3, matplotlib 3.11.2; MAFFT 7.505; IQ-TREE 2.0.7; BLAST+ 2.12.0.
+
+## Revision (November 2026)
+
+| Folder | Content |
+|---|---|
+| `vertebrate_phylogeny/` | Proteome accessions (`assemblies.json`), profile and jackhmmer hits, the 496 added RefSeq proteins (`extra.fa`, lineages in `acc_group.tsv`), core (N-terminal domain + AlbA_2) and AlbA_2 alignments, trimmed alignments, IQ-TREE 2 output, synteny table (`synteny.tsv`, `human_flanks.txt`) and the scripts that produced them (`scripts/`) |
+| `requantification/` | Salmon re-quantification from raw SRA reads against all GRCr8 RefSeq transcripts: 80 BodyMap libraries at 5 M reads (`requant_log2tpm_slfn.csv`, comparison with the deposited counts in `requant_vs_original.tsv` and `age_compare.tsv`), spleen/thymus/testis libraries at 15 M reads (`deep_log2tpm_slfn.csv`), and the astrocyte (GSE165069) and endothelial (GSE245916) IFN datasets (`ifn_requant_*.tsv`); run lists and scripts in `scripts/` |
+| `probe_mapping/` | Exact matching of Rat230_2 and RG_U34A probe sequences (Bioconductor rat2302probe, rgu34aprobe 2.18.0) against all GRCr8 RefSeq transcripts (`probe_check_all.tsv`, `probe_check.py`) |
+
+Pipeline: PyHMMER 0.12.3 (hmmsearch, jackhmmer); MAFFT 7 L-INS-i; ClipKIT 2.16 (kpic-smart-gap); IQ-TREE 2 (ModelFinder/BIC, 1,000 UFBoot, 1,000 SH-aLRT); SRA Toolkit 3.0.3 (`fastq-dump`); Salmon 1.10.2 (selective alignment, k = 23); PyDESeq2 0.7.0.
 
 ## License
 
