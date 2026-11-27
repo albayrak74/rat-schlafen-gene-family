@@ -1,0 +1,77 @@
+{
+ "Rno": [
+  "GCF_036323735.1",
+  "GRCr8",
+  "Rattus norvegicus"
+ ],
+ "Mmu": [
+  "GCF_000001635.27",
+  "GRCm39",
+  "Mus musculus"
+ ],
+ "Hsa": [
+  "GCF_000001405.40",
+  "GRCh38.p14",
+  "Homo sapiens"
+ ],
+ "Mdo": [
+  "GCF_027887165.2",
+  "mMonDom1.pri",
+  "Monodelphis domestica"
+ ],
+ "Oan": [
+  "GCF_004115215.2",
+  "mOrnAna1.pri.v4",
+  "Ornithorhynchus anatinus"
+ ],
+ "Aca": [
+  "GCF_035594765.1",
+  "rAnoCar3.1.pri",
+  "Anolis carolinensis"
+ ],
+ "Ggal": [
+  "GCF_016699485.2",
+  "bGalGal1.mat.broiler.GRCg7b",
+  "Gallus gallus"
+ ],
+ "Cpu": [
+  "GCF_001431845.1",
+  "ASM143184v1",
+  "Calidris pugnax"
+ ],
+ "Cpi": [
+  "GCF_011386835.1",
+  "ASM1138683v2",
+  "Chrysemys picta bellii"
+ ],
+ "Xtr": [
+  "GCF_000004195.4",
+  "UCB_Xtro_10.0",
+  "Xenopus tropicalis"
+ ],
+ "Lch": [
+  "GCF_037176945.1",
+  "fLatCha1.pri",
+  "Latimeria chalumnae"
+ ],
+ "Dre": [
+  "GCF_052040795.2",
+  "GRCz13ab",
+  "Danio rerio"
+ ],
+ "Loc": [
+  "GCF_040954835.1",
+  "fLepOcu1.hap2",
+  "Lepisosteus oculatus"
+ ],
+ "Cmi": [
+  "GCF_018977255.1",
+  "IMCB_Cmil_1.0",
+  "Callorhinchus milii"
+ ],
+ "Pma": [
+  "GCF_048934315.1",
+  "UKy_Petmar_22M1.pri1.0",
+  "Petromyzon marinus"
+ ]
+}
