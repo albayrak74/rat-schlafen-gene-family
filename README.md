@@ -67,3 +67,10 @@ Pipeline: PyHMMER 0.12.3 (hmmsearch, jackhmmer); MAFFT 7 L-INS-i; ClipKIT 2.16 (
 ## License
 
 Code: MIT License. Derived tables and figures: CC BY 4.0.
+
+
+## Additional analyses (Journal of Heredity version)
+
+- `birth_death/`: linear birth–death (λ = μ) model of Schlafen subfamily size in 32 mammals (Hahn et al. 2005 transition probabilities; ultrametric tree from TimeTree 5 pairwise times). `bd.py` fits the single-rate and Rodentia two-rate models, `robust.py` the robustness analyses, `boot.py` the parametric bootstrap of the likelihood-ratio test, `anc.py` the marginal posterior gene numbers at ancestral nodes. Results: `bd_results.json`, `robust.json`, `boot.json`, `anc.json` (Table S13).
+- `slfnl1_placement/`: AU tests of SLFNL1 placement in the AlbA_2 tree under JTT+F+R4 and LG+C20+F+G, and the LG+C20+F+G tree (Table S14a; IQ-TREE 2).
+- `slfn34_conversion/`: coding sequences, codon alignment and windowed synonymous divergence (Nei–Gojobori) of Slfn3/Slfn4-type paralogs in four murine genera (`ks.py`; Table S14b, Fig. S8).
