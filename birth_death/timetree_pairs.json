@@ -1,0 +1,1986 @@
+{
+"Acomys_russatus|Arvicanthis_niloticus": [
+24.24025,
+"60746,61156,Acomys russatus,Arvicanthis niloticus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Acomys_russatus|Bos_taurus": [
+89.48067,
+"60746,9913,Acomys russatus,Bos taurus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Acomys_russatus|Canis_lupus_familiaris": [
+89.48067,
+"60746,9615,Acomys russatus,Canis lupus familiaris,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Acomys_russatus|Cavia_porcellus": [
+69.81511,
+"60746,10141,Acomys russatus,Cavia porcellus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Acomys_russatus|Cricetulus_griseus": [
+26.2172,
+"60746,10029,Acomys russatus,Cricetulus griseus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Acomys_russatus|Dasypus_novemcinctus": [
+96.97232,
+"60746,9361,Acomys russatus,Dasypus novemcinctus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Acomys_russatus|Equus_caballus": [
+89.48067,
+"60746,9796,Acomys russatus,Equus caballus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Acomys_russatus|Felis_catus": [
+89.48067,
+"60746,9685,Acomys russatus,Felis catus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Acomys_russatus|Grammomys_surdaster": [
+24.24025,
+"60746,491861,Acomys russatus,Grammomys surdaster,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Acomys_russatus|Homo_sapiens": [
+83.51396,
+"60746,9606,Acomys russatus,Homo sapiens,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Acomys_russatus|Ictidomys_tridecemlineatus": [
+69.81511,
+"60746,43179,Acomys russatus,Ictidomys tridecemlineatus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Acomys_russatus|Jaculus_jaculus": [
+53.49318,
+"60746,51337,Acomys russatus,Jaculus jaculus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Acomys_russatus|Loxodonta_africana": [
+96.97232,
+"60746,9785,Acomys russatus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Acomys_russatus|Macaca_mulatta": [
+83.51396,
+"60746,9544,Acomys russatus,Macaca mulatta,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Acomys_russatus|Mastomys_coucha": [
+24.24025,
+"60746,35658,Acomys russatus,Mastomys coucha,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Acomys_russatus|Meriones_unguiculatus": [
+17.838,
+"60746,10047,Acomys russatus,Meriones unguiculatus,14,17.838002332272,16.712545806337,18.963458858208,17.838"
+],
+"Acomys_russatus|Mesocricetus_auratus": [
+26.2172,
+"60746,10036,Acomys russatus,Mesocricetus auratus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Acomys_russatus|Microtus_ochrogaster": [
+26.2172,
+"60746,79684,Acomys russatus,Microtus ochrogaster,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Acomys_russatus|Monodelphis_domestica": [
+159.15818,
+"60746,13616,Acomys russatus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Acomys_russatus|Mus_caroli": [
+24.24025,
+"60746,10089,Acomys russatus,Mus caroli,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Acomys_russatus|Mus_musculus": [
+24.24025,
+"60746,10090,Acomys russatus,Mus musculus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Acomys_russatus|Mus_pahari": [
+24.24025,
+"60746,10093,Acomys russatus,Mus pahari,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Acomys_russatus|Nannospalax_galili": [
+43.49987,
+"60746,1026970,Acomys russatus,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Acomys_russatus|Ornithorhynchus_anatinus": [
+181.19192,
+"60746,9258,Acomys russatus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Acomys_russatus|Oryctolagus_cuniculus": [
+75.43196,
+"60746,9986,Acomys russatus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Acomys_russatus|Peromyscus_maniculatus": [
+26.2172,
+"60746,10042,Acomys russatus,Peromyscus maniculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Acomys_russatus|Phyllostomus_discolor": [
+89.48067,
+"60746,89673,Acomys russatus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Acomys_russatus|Psammomys_obesus": [
+17.838,
+"60746,48139,Acomys russatus,Psammomys obesus,14,17.838002332272,16.712545806337,18.963458858208,17.838"
+],
+"Acomys_russatus|Rattus_norvegicus": [
+24.24025,
+"60746,10116,Acomys russatus,Rattus norvegicus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Acomys_russatus|Rattus_rattus": [
+24.24025,
+"60746,10117,Acomys russatus,Rattus rattus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Acomys_russatus|Sus_scrofa": [
+89.48067,
+"60746,9823,Acomys russatus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Arvicanthis_niloticus|Bos_taurus": [
+89.48067,
+"61156,9913,Arvicanthis niloticus,Bos taurus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Arvicanthis_niloticus|Canis_lupus_familiaris": [
+89.48067,
+"61156,9615,Arvicanthis niloticus,Canis lupus familiaris,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Arvicanthis_niloticus|Cavia_porcellus": [
+69.81511,
+"61156,10141,Arvicanthis niloticus,Cavia porcellus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Arvicanthis_niloticus|Cricetulus_griseus": [
+26.2172,
+"61156,10029,Arvicanthis niloticus,Cricetulus griseus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Arvicanthis_niloticus|Dasypus_novemcinctus": [
+96.97232,
+"61156,9361,Arvicanthis niloticus,Dasypus novemcinctus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Arvicanthis_niloticus|Equus_caballus": [
+89.48067,
+"61156,9796,Arvicanthis niloticus,Equus caballus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Arvicanthis_niloticus|Felis_catus": [
+89.48067,
+"61156,9685,Arvicanthis niloticus,Felis catus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Arvicanthis_niloticus|Grammomys_surdaster": [
+6.89488,
+"61156,491861,Arvicanthis niloticus,Grammomys surdaster,6,6.5971999999936,6.3551277035541,6.8392722964331,6.89488"
+],
+"Arvicanthis_niloticus|Homo_sapiens": [
+83.51396,
+"61156,9606,Arvicanthis niloticus,Homo sapiens,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Arvicanthis_niloticus|Ictidomys_tridecemlineatus": [
+69.81511,
+"61156,43179,Arvicanthis niloticus,Ictidomys tridecemlineatus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Arvicanthis_niloticus|Jaculus_jaculus": [
+53.49318,
+"61156,51337,Arvicanthis niloticus,Jaculus jaculus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Arvicanthis_niloticus|Loxodonta_africana": [
+96.97232,
+"61156,9785,Arvicanthis niloticus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Arvicanthis_niloticus|Macaca_mulatta": [
+83.51396,
+"61156,9544,Arvicanthis niloticus,Macaca mulatta,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Arvicanthis_niloticus|Mastomys_coucha": [
+10.67521,
+"61156,35658,Arvicanthis niloticus,Mastomys coucha,6,10.6752102273,8.8496682234253,12.500752231175,10.67521"
+],
+"Arvicanthis_niloticus|Meriones_unguiculatus": [
+24.24025,
+"61156,10047,Arvicanthis niloticus,Meriones unguiculatus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Arvicanthis_niloticus|Mesocricetus_auratus": [
+26.2172,
+"61156,10036,Arvicanthis niloticus,Mesocricetus auratus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Arvicanthis_niloticus|Microtus_ochrogaster": [
+26.2172,
+"61156,79684,Arvicanthis niloticus,Microtus ochrogaster,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Arvicanthis_niloticus|Monodelphis_domestica": [
+159.15818,
+"61156,13616,Arvicanthis niloticus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Arvicanthis_niloticus|Mus_caroli": [
+10.67521,
+"61156,10089,Arvicanthis niloticus,Mus caroli,6,10.6752102273,8.8496682234253,12.500752231175,10.67521"
+],
+"Arvicanthis_niloticus|Mus_musculus": [
+10.67521,
+"61156,10090,Arvicanthis niloticus,Mus musculus,6,10.6752102273,8.8496682234253,12.500752231175,10.67521"
+],
+"Arvicanthis_niloticus|Mus_pahari": [
+10.67521,
+"61156,10093,Arvicanthis niloticus,Mus pahari,6,10.6752102273,8.8496682234253,12.500752231175,10.67521"
+],
+"Arvicanthis_niloticus|Nannospalax_galili": [
+43.49987,
+"61156,1026970,Arvicanthis niloticus,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Arvicanthis_niloticus|Ornithorhynchus_anatinus": [
+181.19192,
+"61156,9258,Arvicanthis niloticus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Arvicanthis_niloticus|Oryctolagus_cuniculus": [
+75.43196,
+"61156,9986,Arvicanthis niloticus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Arvicanthis_niloticus|Peromyscus_maniculatus": [
+26.2172,
+"61156,10042,Arvicanthis niloticus,Peromyscus maniculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Arvicanthis_niloticus|Phyllostomus_discolor": [
+89.48067,
+"61156,89673,Arvicanthis niloticus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Arvicanthis_niloticus|Psammomys_obesus": [
+24.24025,
+"61156,48139,Arvicanthis niloticus,Psammomys obesus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Arvicanthis_niloticus|Rattus_norvegicus": [
+13.27372,
+"61156,10116,Arvicanthis niloticus,Rattus norvegicus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Arvicanthis_niloticus|Rattus_rattus": [
+13.27372,
+"61156,10117,Arvicanthis niloticus,Rattus rattus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Arvicanthis_niloticus|Sus_scrofa": [
+89.48067,
+"61156,9823,Arvicanthis niloticus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Canis_lupus_familiaris": [
+75.95421,
+"9913,9615,Bos taurus,Canis lupus familiaris,29,75.954212796866,72.061591625728,79.846833968005,75.95421"
+],
+"Bos_taurus|Cavia_porcellus": [
+89.48067,
+"9913,10141,Bos taurus,Cavia porcellus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Cricetulus_griseus": [
+89.48067,
+"9913,10029,Bos taurus,Cricetulus griseus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Dasypus_novemcinctus": [
+96.97232,
+"9913,9361,Bos taurus,Dasypus novemcinctus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Bos_taurus|Equus_caballus": [
+75.95421,
+"9913,9796,Bos taurus,Equus caballus,29,75.954212796866,72.061591625728,79.846833968005,75.95421"
+],
+"Bos_taurus|Felis_catus": [
+75.95421,
+"9913,9685,Bos taurus,Felis catus,29,75.954212796866,72.061591625728,79.846833968005,75.95421"
+],
+"Bos_taurus|Grammomys_surdaster": [
+89.48067,
+"9913,491861,Bos taurus,Grammomys surdaster,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Homo_sapiens": [
+89.48067,
+"9913,9606,Bos taurus,Homo sapiens,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Ictidomys_tridecemlineatus": [
+89.48067,
+"9913,43179,Bos taurus,Ictidomys tridecemlineatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Jaculus_jaculus": [
+89.48067,
+"9913,51337,Bos taurus,Jaculus jaculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Loxodonta_africana": [
+96.97232,
+"9913,9785,Bos taurus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Bos_taurus|Macaca_mulatta": [
+89.48067,
+"9913,9544,Bos taurus,Macaca mulatta,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Mastomys_coucha": [
+89.48067,
+"9913,35658,Bos taurus,Mastomys coucha,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Meriones_unguiculatus": [
+89.48067,
+"9913,10047,Bos taurus,Meriones unguiculatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Mesocricetus_auratus": [
+89.48067,
+"9913,10036,Bos taurus,Mesocricetus auratus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Microtus_ochrogaster": [
+89.48067,
+"9913,79684,Bos taurus,Microtus ochrogaster,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Monodelphis_domestica": [
+159.15818,
+"9913,13616,Bos taurus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Bos_taurus|Mus_caroli": [
+89.48067,
+"9913,10089,Bos taurus,Mus caroli,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Mus_musculus": [
+89.48067,
+"9913,10090,Bos taurus,Mus musculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Mus_pahari": [
+89.48067,
+"9913,10093,Bos taurus,Mus pahari,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Nannospalax_galili": [
+89.48067,
+"9913,1026970,Bos taurus,Nannospalax galili,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Ornithorhynchus_anatinus": [
+181.19192,
+"9913,9258,Bos taurus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Bos_taurus|Oryctolagus_cuniculus": [
+89.48067,
+"9913,9986,Bos taurus,Oryctolagus cuniculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Peromyscus_maniculatus": [
+89.48067,
+"9913,10042,Bos taurus,Peromyscus maniculatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Phyllostomus_discolor": [
+79.30243,
+"9913,89673,Bos taurus,Phyllostomus discolor,26,79.302427656045,76.162121279602,82.442734032487,79.30243"
+],
+"Bos_taurus|Psammomys_obesus": [
+89.48067,
+"9913,48139,Bos taurus,Psammomys obesus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Rattus_norvegicus": [
+89.48067,
+"9913,10116,Bos taurus,Rattus norvegicus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Rattus_rattus": [
+89.48067,
+"9913,10117,Bos taurus,Rattus rattus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Bos_taurus|Sus_scrofa": [
+58.95515,
+"9913,9823,Bos taurus,Sus scrofa,27,58.955149311762,55.54297668668,62.367321936844,58.95515"
+],
+"Canis_lupus_familiaris|Cavia_porcellus": [
+89.48067,
+"9615,10141,Canis lupus familiaris,Cavia porcellus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Cricetulus_griseus": [
+89.48067,
+"9615,10029,Canis lupus familiaris,Cricetulus griseus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Dasypus_novemcinctus": [
+96.97232,
+"9615,9361,Canis lupus familiaris,Dasypus novemcinctus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Canis_lupus_familiaris|Equus_caballus": [
+73.20067,
+"9615,9796,Canis lupus familiaris,Equus caballus,24,72.314430526313,68.642401746281,75.986459306344,73.20067"
+],
+"Canis_lupus_familiaris|Felis_catus": [
+53.66287,
+"9615,9685,Canis lupus familiaris,Felis catus,47,53.66287200618,51.210794312179,56.114949700182,53.66287"
+],
+"Canis_lupus_familiaris|Grammomys_surdaster": [
+89.48067,
+"9615,491861,Canis lupus familiaris,Grammomys surdaster,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Homo_sapiens": [
+89.48067,
+"9615,9606,Canis lupus familiaris,Homo sapiens,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Ictidomys_tridecemlineatus": [
+89.48067,
+"9615,43179,Canis lupus familiaris,Ictidomys tridecemlineatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Jaculus_jaculus": [
+89.48067,
+"9615,51337,Canis lupus familiaris,Jaculus jaculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Loxodonta_africana": [
+96.97232,
+"9615,9785,Canis lupus familiaris,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Canis_lupus_familiaris|Macaca_mulatta": [
+89.48067,
+"9615,9544,Canis lupus familiaris,Macaca mulatta,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Mastomys_coucha": [
+89.48067,
+"9615,35658,Canis lupus familiaris,Mastomys coucha,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Meriones_unguiculatus": [
+89.48067,
+"9615,10047,Canis lupus familiaris,Meriones unguiculatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Mesocricetus_auratus": [
+89.48067,
+"9615,10036,Canis lupus familiaris,Mesocricetus auratus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Microtus_ochrogaster": [
+89.48067,
+"9615,79684,Canis lupus familiaris,Microtus ochrogaster,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Monodelphis_domestica": [
+159.15818,
+"9615,13616,Canis lupus familiaris,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Canis_lupus_familiaris|Mus_caroli": [
+89.48067,
+"9615,10089,Canis lupus familiaris,Mus caroli,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Mus_musculus": [
+89.48067,
+"9615,10090,Canis lupus familiaris,Mus musculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Mus_pahari": [
+89.48067,
+"9615,10093,Canis lupus familiaris,Mus pahari,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Nannospalax_galili": [
+89.48067,
+"9615,1026970,Canis lupus familiaris,Nannospalax galili,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Ornithorhynchus_anatinus": [
+181.19192,
+"9615,9258,Canis lupus familiaris,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Canis_lupus_familiaris|Oryctolagus_cuniculus": [
+89.48067,
+"9615,9986,Canis lupus familiaris,Oryctolagus cuniculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Peromyscus_maniculatus": [
+89.48067,
+"9615,10042,Canis lupus familiaris,Peromyscus maniculatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Phyllostomus_discolor": [
+79.30243,
+"9615,89673,Canis lupus familiaris,Phyllostomus discolor,26,79.302427656045,76.162121279602,82.442734032487,79.30243"
+],
+"Canis_lupus_familiaris|Psammomys_obesus": [
+89.48067,
+"9615,48139,Canis lupus familiaris,Psammomys obesus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Rattus_norvegicus": [
+89.48067,
+"9615,10116,Canis lupus familiaris,Rattus norvegicus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Rattus_rattus": [
+89.48067,
+"9615,10117,Canis lupus familiaris,Rattus rattus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Canis_lupus_familiaris|Sus_scrofa": [
+75.95421,
+"9615,9823,Canis lupus familiaris,Sus scrofa,29,75.954212796866,72.061591625728,79.846833968005,75.95421"
+],
+"Cavia_porcellus|Cricetulus_griseus": [
+69.81511,
+"10141,10029,Cavia porcellus,Cricetulus griseus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Dasypus_novemcinctus": [
+96.97232,
+"10141,9361,Cavia porcellus,Dasypus novemcinctus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Cavia_porcellus|Equus_caballus": [
+89.48067,
+"10141,9796,Cavia porcellus,Equus caballus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Cavia_porcellus|Felis_catus": [
+89.48067,
+"10141,9685,Cavia porcellus,Felis catus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Cavia_porcellus|Grammomys_surdaster": [
+69.81511,
+"10141,491861,Cavia porcellus,Grammomys surdaster,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Homo_sapiens": [
+83.51396,
+"10141,9606,Cavia porcellus,Homo sapiens,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Cavia_porcellus|Ictidomys_tridecemlineatus": [
+69.81511,
+"10141,43179,Cavia porcellus,Ictidomys tridecemlineatus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Cavia_porcellus|Jaculus_jaculus": [
+69.81511,
+"10141,51337,Cavia porcellus,Jaculus jaculus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Loxodonta_africana": [
+96.97232,
+"10141,9785,Cavia porcellus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Cavia_porcellus|Macaca_mulatta": [
+83.51396,
+"10141,9544,Cavia porcellus,Macaca mulatta,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Cavia_porcellus|Mastomys_coucha": [
+69.81511,
+"10141,35658,Cavia porcellus,Mastomys coucha,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Meriones_unguiculatus": [
+69.81511,
+"10141,10047,Cavia porcellus,Meriones unguiculatus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Mesocricetus_auratus": [
+69.81511,
+"10141,10036,Cavia porcellus,Mesocricetus auratus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Microtus_ochrogaster": [
+69.81511,
+"10141,79684,Cavia porcellus,Microtus ochrogaster,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Monodelphis_domestica": [
+159.15818,
+"10141,13616,Cavia porcellus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Cavia_porcellus|Mus_caroli": [
+69.81511,
+"10141,10089,Cavia porcellus,Mus caroli,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Mus_musculus": [
+69.81511,
+"10141,10090,Cavia porcellus,Mus musculus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Mus_pahari": [
+69.81511,
+"10141,10093,Cavia porcellus,Mus pahari,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Nannospalax_galili": [
+69.81511,
+"10141,1026970,Cavia porcellus,Nannospalax galili,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Ornithorhynchus_anatinus": [
+181.19192,
+"10141,9258,Cavia porcellus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Cavia_porcellus|Oryctolagus_cuniculus": [
+75.43196,
+"10141,9986,Cavia porcellus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Cavia_porcellus|Peromyscus_maniculatus": [
+69.81511,
+"10141,10042,Cavia porcellus,Peromyscus maniculatus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Phyllostomus_discolor": [
+89.48067,
+"10141,89673,Cavia porcellus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Cavia_porcellus|Psammomys_obesus": [
+69.81511,
+"10141,48139,Cavia porcellus,Psammomys obesus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Rattus_norvegicus": [
+69.81511,
+"10141,10116,Cavia porcellus,Rattus norvegicus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Rattus_rattus": [
+69.81511,
+"10141,10117,Cavia porcellus,Rattus rattus,26,70.895825969515,63.250236712536,78.541415226493,69.81511"
+],
+"Cavia_porcellus|Sus_scrofa": [
+89.48067,
+"10141,9823,Cavia porcellus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Cricetulus_griseus|Dasypus_novemcinctus": [
+96.97232,
+"10029,9361,Cricetulus griseus,Dasypus novemcinctus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Cricetulus_griseus|Equus_caballus": [
+89.48067,
+"10029,9796,Cricetulus griseus,Equus caballus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Cricetulus_griseus|Felis_catus": [
+89.48067,
+"10029,9685,Cricetulus griseus,Felis catus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Cricetulus_griseus|Grammomys_surdaster": [
+26.2172,
+"10029,491861,Cricetulus griseus,Grammomys surdaster,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Homo_sapiens": [
+83.51396,
+"10029,9606,Cricetulus griseus,Homo sapiens,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Cricetulus_griseus|Ictidomys_tridecemlineatus": [
+69.81511,
+"10029,43179,Cricetulus griseus,Ictidomys tridecemlineatus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Cricetulus_griseus|Jaculus_jaculus": [
+53.49318,
+"10029,51337,Cricetulus griseus,Jaculus jaculus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Cricetulus_griseus|Loxodonta_africana": [
+96.97232,
+"10029,9785,Cricetulus griseus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Cricetulus_griseus|Macaca_mulatta": [
+83.51396,
+"10029,9544,Cricetulus griseus,Macaca mulatta,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Cricetulus_griseus|Mastomys_coucha": [
+26.2172,
+"10029,35658,Cricetulus griseus,Mastomys coucha,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Meriones_unguiculatus": [
+26.2172,
+"10029,10047,Cricetulus griseus,Meriones unguiculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Mesocricetus_auratus": [
+13.38904,
+"10029,10036,Cricetulus griseus,Mesocricetus auratus,10,13.389035321961,9.4106946180303,17.367376025892,13.38904"
+],
+"Cricetulus_griseus|Microtus_ochrogaster": [
+18.02785,
+"10029,79684,Cricetulus griseus,Microtus ochrogaster,20,18.027849821544,15.578378266552,20.477321376537,18.02785"
+],
+"Cricetulus_griseus|Monodelphis_domestica": [
+159.15818,
+"10029,13616,Cricetulus griseus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Cricetulus_griseus|Mus_caroli": [
+26.2172,
+"10029,10089,Cricetulus griseus,Mus caroli,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Mus_musculus": [
+26.2172,
+"10029,10090,Cricetulus griseus,Mus musculus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Mus_pahari": [
+26.2172,
+"10029,10093,Cricetulus griseus,Mus pahari,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Nannospalax_galili": [
+43.49987,
+"10029,1026970,Cricetulus griseus,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Cricetulus_griseus|Ornithorhynchus_anatinus": [
+181.19192,
+"10029,9258,Cricetulus griseus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Cricetulus_griseus|Oryctolagus_cuniculus": [
+75.43196,
+"10029,9986,Cricetulus griseus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Cricetulus_griseus|Peromyscus_maniculatus": [
+19.44472,
+"10029,10042,Cricetulus griseus,Peromyscus maniculatus,10,18.751940326082,14.426222211167,23.077658440997,19.44472"
+],
+"Cricetulus_griseus|Phyllostomus_discolor": [
+89.48067,
+"10029,89673,Cricetulus griseus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Cricetulus_griseus|Psammomys_obesus": [
+26.2172,
+"10029,48139,Cricetulus griseus,Psammomys obesus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Rattus_norvegicus": [
+26.2172,
+"10029,10116,Cricetulus griseus,Rattus norvegicus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Rattus_rattus": [
+26.2172,
+"10029,10117,Cricetulus griseus,Rattus rattus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Cricetulus_griseus|Sus_scrofa": [
+89.48067,
+"10029,9823,Cricetulus griseus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Dasypus_novemcinctus|Equus_caballus": [
+96.97232,
+"9361,9796,Dasypus novemcinctus,Equus caballus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Felis_catus": [
+96.97232,
+"9361,9685,Dasypus novemcinctus,Felis catus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Grammomys_surdaster": [
+96.97232,
+"9361,491861,Dasypus novemcinctus,Grammomys surdaster,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Homo_sapiens": [
+96.97232,
+"9361,9606,Dasypus novemcinctus,Homo sapiens,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Ictidomys_tridecemlineatus": [
+96.97232,
+"9361,43179,Dasypus novemcinctus,Ictidomys tridecemlineatus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Jaculus_jaculus": [
+96.97232,
+"9361,51337,Dasypus novemcinctus,Jaculus jaculus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Loxodonta_africana": [
+90.59373,
+"9361,9785,Dasypus novemcinctus,Loxodonta africana,16,90.593730421125,85.611467530932,95.575993311318,90.59373"
+],
+"Dasypus_novemcinctus|Macaca_mulatta": [
+96.97232,
+"9361,9544,Dasypus novemcinctus,Macaca mulatta,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Mastomys_coucha": [
+96.97232,
+"9361,35658,Dasypus novemcinctus,Mastomys coucha,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Meriones_unguiculatus": [
+96.97232,
+"9361,10047,Dasypus novemcinctus,Meriones unguiculatus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Mesocricetus_auratus": [
+96.97232,
+"9361,10036,Dasypus novemcinctus,Mesocricetus auratus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Microtus_ochrogaster": [
+96.97232,
+"9361,79684,Dasypus novemcinctus,Microtus ochrogaster,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Monodelphis_domestica": [
+159.15818,
+"9361,13616,Dasypus novemcinctus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Dasypus_novemcinctus|Mus_caroli": [
+96.97232,
+"9361,10089,Dasypus novemcinctus,Mus caroli,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Mus_musculus": [
+96.97232,
+"9361,10090,Dasypus novemcinctus,Mus musculus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Mus_pahari": [
+96.97232,
+"9361,10093,Dasypus novemcinctus,Mus pahari,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Nannospalax_galili": [
+96.97232,
+"9361,1026970,Dasypus novemcinctus,Nannospalax galili,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Ornithorhynchus_anatinus": [
+181.19192,
+"9361,9258,Dasypus novemcinctus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Dasypus_novemcinctus|Oryctolagus_cuniculus": [
+96.97232,
+"9361,9986,Dasypus novemcinctus,Oryctolagus cuniculus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Peromyscus_maniculatus": [
+96.97232,
+"9361,10042,Dasypus novemcinctus,Peromyscus maniculatus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Phyllostomus_discolor": [
+96.97232,
+"9361,89673,Dasypus novemcinctus,Phyllostomus discolor,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Psammomys_obesus": [
+96.97232,
+"9361,48139,Dasypus novemcinctus,Psammomys obesus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Rattus_norvegicus": [
+96.97232,
+"9361,10116,Dasypus novemcinctus,Rattus norvegicus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Rattus_rattus": [
+96.97232,
+"9361,10117,Dasypus novemcinctus,Rattus rattus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Dasypus_novemcinctus|Sus_scrofa": [
+96.97232,
+"9361,9823,Dasypus novemcinctus,Sus scrofa,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Equus_caballus|Felis_catus": [
+73.20067,
+"9796,9685,Equus caballus,Felis catus,24,72.314430526313,68.642401746281,75.986459306344,73.20067"
+],
+"Equus_caballus|Grammomys_surdaster": [
+89.48067,
+"9796,491861,Equus caballus,Grammomys surdaster,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Homo_sapiens": [
+89.48067,
+"9796,9606,Equus caballus,Homo sapiens,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Ictidomys_tridecemlineatus": [
+89.48067,
+"9796,43179,Equus caballus,Ictidomys tridecemlineatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Jaculus_jaculus": [
+89.48067,
+"9796,51337,Equus caballus,Jaculus jaculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Loxodonta_africana": [
+96.97232,
+"9796,9785,Equus caballus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Equus_caballus|Macaca_mulatta": [
+89.48067,
+"9796,9544,Equus caballus,Macaca mulatta,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Mastomys_coucha": [
+89.48067,
+"9796,35658,Equus caballus,Mastomys coucha,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Meriones_unguiculatus": [
+89.48067,
+"9796,10047,Equus caballus,Meriones unguiculatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Mesocricetus_auratus": [
+89.48067,
+"9796,10036,Equus caballus,Mesocricetus auratus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Microtus_ochrogaster": [
+89.48067,
+"9796,79684,Equus caballus,Microtus ochrogaster,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Monodelphis_domestica": [
+159.15818,
+"9796,13616,Equus caballus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Equus_caballus|Mus_caroli": [
+89.48067,
+"9796,10089,Equus caballus,Mus caroli,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Mus_musculus": [
+89.48067,
+"9796,10090,Equus caballus,Mus musculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Mus_pahari": [
+89.48067,
+"9796,10093,Equus caballus,Mus pahari,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Nannospalax_galili": [
+89.48067,
+"9796,1026970,Equus caballus,Nannospalax galili,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Ornithorhynchus_anatinus": [
+181.19192,
+"9796,9258,Equus caballus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Equus_caballus|Oryctolagus_cuniculus": [
+89.48067,
+"9796,9986,Equus caballus,Oryctolagus cuniculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Peromyscus_maniculatus": [
+89.48067,
+"9796,10042,Equus caballus,Peromyscus maniculatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Phyllostomus_discolor": [
+79.30243,
+"9796,89673,Equus caballus,Phyllostomus discolor,26,79.302427656045,76.162121279602,82.442734032487,79.30243"
+],
+"Equus_caballus|Psammomys_obesus": [
+89.48067,
+"9796,48139,Equus caballus,Psammomys obesus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Rattus_norvegicus": [
+89.48067,
+"9796,10116,Equus caballus,Rattus norvegicus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Rattus_rattus": [
+89.48067,
+"9796,10117,Equus caballus,Rattus rattus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Equus_caballus|Sus_scrofa": [
+75.95421,
+"9796,9823,Equus caballus,Sus scrofa,29,75.954212796866,72.061591625728,79.846833968005,75.95421"
+],
+"Felis_catus|Grammomys_surdaster": [
+89.48067,
+"9685,491861,Felis catus,Grammomys surdaster,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Homo_sapiens": [
+89.48067,
+"9685,9606,Felis catus,Homo sapiens,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Ictidomys_tridecemlineatus": [
+89.48067,
+"9685,43179,Felis catus,Ictidomys tridecemlineatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Jaculus_jaculus": [
+89.48067,
+"9685,51337,Felis catus,Jaculus jaculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Loxodonta_africana": [
+96.97232,
+"9685,9785,Felis catus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Felis_catus|Macaca_mulatta": [
+89.48067,
+"9685,9544,Felis catus,Macaca mulatta,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Mastomys_coucha": [
+89.48067,
+"9685,35658,Felis catus,Mastomys coucha,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Meriones_unguiculatus": [
+89.48067,
+"9685,10047,Felis catus,Meriones unguiculatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Mesocricetus_auratus": [
+89.48067,
+"9685,10036,Felis catus,Mesocricetus auratus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Microtus_ochrogaster": [
+89.48067,
+"9685,79684,Felis catus,Microtus ochrogaster,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Monodelphis_domestica": [
+159.15818,
+"9685,13616,Felis catus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Felis_catus|Mus_caroli": [
+89.48067,
+"9685,10089,Felis catus,Mus caroli,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Mus_musculus": [
+89.48067,
+"9685,10090,Felis catus,Mus musculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Mus_pahari": [
+89.48067,
+"9685,10093,Felis catus,Mus pahari,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Nannospalax_galili": [
+89.48067,
+"9685,1026970,Felis catus,Nannospalax galili,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Ornithorhynchus_anatinus": [
+181.19192,
+"9685,9258,Felis catus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Felis_catus|Oryctolagus_cuniculus": [
+89.48067,
+"9685,9986,Felis catus,Oryctolagus cuniculus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Peromyscus_maniculatus": [
+89.48067,
+"9685,10042,Felis catus,Peromyscus maniculatus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Phyllostomus_discolor": [
+79.30243,
+"9685,89673,Felis catus,Phyllostomus discolor,26,79.302427656045,76.162121279602,82.442734032487,79.30243"
+],
+"Felis_catus|Psammomys_obesus": [
+89.48067,
+"9685,48139,Felis catus,Psammomys obesus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Rattus_norvegicus": [
+89.48067,
+"9685,10116,Felis catus,Rattus norvegicus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Rattus_rattus": [
+89.48067,
+"9685,10117,Felis catus,Rattus rattus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Felis_catus|Sus_scrofa": [
+75.95421,
+"9685,9823,Felis catus,Sus scrofa,29,75.954212796866,72.061591625728,79.846833968005,75.95421"
+],
+"Grammomys_surdaster|Homo_sapiens": [
+83.51396,
+"491861,9606,Grammomys surdaster,Homo sapiens,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Grammomys_surdaster|Ictidomys_tridecemlineatus": [
+69.81511,
+"491861,43179,Grammomys surdaster,Ictidomys tridecemlineatus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Grammomys_surdaster|Jaculus_jaculus": [
+53.49318,
+"491861,51337,Grammomys surdaster,Jaculus jaculus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Grammomys_surdaster|Loxodonta_africana": [
+96.97232,
+"491861,9785,Grammomys surdaster,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Grammomys_surdaster|Macaca_mulatta": [
+83.51396,
+"491861,9544,Grammomys surdaster,Macaca mulatta,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Grammomys_surdaster|Mastomys_coucha": [
+10.67521,
+"491861,35658,Grammomys surdaster,Mastomys coucha,6,10.6752102273,8.8496682234253,12.500752231175,10.67521"
+],
+"Grammomys_surdaster|Meriones_unguiculatus": [
+24.24025,
+"491861,10047,Grammomys surdaster,Meriones unguiculatus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Grammomys_surdaster|Mesocricetus_auratus": [
+26.2172,
+"491861,10036,Grammomys surdaster,Mesocricetus auratus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Grammomys_surdaster|Microtus_ochrogaster": [
+26.2172,
+"491861,79684,Grammomys surdaster,Microtus ochrogaster,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Grammomys_surdaster|Monodelphis_domestica": [
+159.15818,
+"491861,13616,Grammomys surdaster,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Grammomys_surdaster|Mus_caroli": [
+10.67521,
+"491861,10089,Grammomys surdaster,Mus caroli,6,10.6752102273,8.8496682234253,12.500752231175,10.67521"
+],
+"Grammomys_surdaster|Mus_musculus": [
+10.67521,
+"491861,10090,Grammomys surdaster,Mus musculus,6,10.6752102273,8.8496682234253,12.500752231175,10.67521"
+],
+"Grammomys_surdaster|Mus_pahari": [
+10.67521,
+"491861,10093,Grammomys surdaster,Mus pahari,6,10.6752102273,8.8496682234253,12.500752231175,10.67521"
+],
+"Grammomys_surdaster|Nannospalax_galili": [
+43.49987,
+"491861,1026970,Grammomys surdaster,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Grammomys_surdaster|Ornithorhynchus_anatinus": [
+181.19192,
+"491861,9258,Grammomys surdaster,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Grammomys_surdaster|Oryctolagus_cuniculus": [
+75.43196,
+"491861,9986,Grammomys surdaster,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Grammomys_surdaster|Peromyscus_maniculatus": [
+26.2172,
+"491861,10042,Grammomys surdaster,Peromyscus maniculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Grammomys_surdaster|Phyllostomus_discolor": [
+89.48067,
+"491861,89673,Grammomys surdaster,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Grammomys_surdaster|Psammomys_obesus": [
+24.24025,
+"491861,48139,Grammomys surdaster,Psammomys obesus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Grammomys_surdaster|Rattus_norvegicus": [
+13.27372,
+"491861,10116,Grammomys surdaster,Rattus norvegicus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Grammomys_surdaster|Rattus_rattus": [
+13.27372,
+"491861,10117,Grammomys surdaster,Rattus rattus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Grammomys_surdaster|Sus_scrofa": [
+89.48067,
+"491861,9823,Grammomys surdaster,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Homo_sapiens|Ictidomys_tridecemlineatus": [
+83.51396,
+"9606,43179,Homo sapiens,Ictidomys tridecemlineatus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Jaculus_jaculus": [
+83.51396,
+"9606,51337,Homo sapiens,Jaculus jaculus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Loxodonta_africana": [
+96.97232,
+"9606,9785,Homo sapiens,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Homo_sapiens|Macaca_mulatta": [
+28.89794,
+"9606,9544,Homo sapiens,Macaca mulatta,87,28.897943781257,27.810465034189,29.985422528326,28.89794"
+],
+"Homo_sapiens|Mastomys_coucha": [
+83.51396,
+"9606,35658,Homo sapiens,Mastomys coucha,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Meriones_unguiculatus": [
+83.51396,
+"9606,10047,Homo sapiens,Meriones unguiculatus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Mesocricetus_auratus": [
+83.51396,
+"9606,10036,Homo sapiens,Mesocricetus auratus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Microtus_ochrogaster": [
+83.51396,
+"9606,79684,Homo sapiens,Microtus ochrogaster,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Monodelphis_domestica": [
+159.15818,
+"9606,13616,Homo sapiens,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Homo_sapiens|Mus_caroli": [
+83.51396,
+"9606,10089,Homo sapiens,Mus caroli,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Mus_musculus": [
+83.51396,
+"9606,10090,Homo sapiens,Mus musculus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Mus_pahari": [
+83.51396,
+"9606,10093,Homo sapiens,Mus pahari,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Nannospalax_galili": [
+83.51396,
+"9606,1026970,Homo sapiens,Nannospalax galili,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Ornithorhynchus_anatinus": [
+181.19192,
+"9606,9258,Homo sapiens,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Homo_sapiens|Oryctolagus_cuniculus": [
+83.51396,
+"9606,9986,Homo sapiens,Oryctolagus cuniculus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Peromyscus_maniculatus": [
+83.51396,
+"9606,10042,Homo sapiens,Peromyscus maniculatus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Phyllostomus_discolor": [
+89.48067,
+"9606,89673,Homo sapiens,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Homo_sapiens|Psammomys_obesus": [
+83.51396,
+"9606,48139,Homo sapiens,Psammomys obesus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Rattus_norvegicus": [
+83.51396,
+"9606,10116,Homo sapiens,Rattus norvegicus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Rattus_rattus": [
+83.51396,
+"9606,10117,Homo sapiens,Rattus rattus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Homo_sapiens|Sus_scrofa": [
+89.48067,
+"9606,9823,Homo sapiens,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Ictidomys_tridecemlineatus|Jaculus_jaculus": [
+69.81511,
+"43179,51337,Ictidomys tridecemlineatus,Jaculus jaculus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Loxodonta_africana": [
+96.97232,
+"43179,9785,Ictidomys tridecemlineatus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Ictidomys_tridecemlineatus|Macaca_mulatta": [
+83.51396,
+"43179,9544,Ictidomys tridecemlineatus,Macaca mulatta,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Ictidomys_tridecemlineatus|Mastomys_coucha": [
+69.81511,
+"43179,35658,Ictidomys tridecemlineatus,Mastomys coucha,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Meriones_unguiculatus": [
+69.81511,
+"43179,10047,Ictidomys tridecemlineatus,Meriones unguiculatus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Mesocricetus_auratus": [
+69.81511,
+"43179,10036,Ictidomys tridecemlineatus,Mesocricetus auratus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Microtus_ochrogaster": [
+69.81511,
+"43179,79684,Ictidomys tridecemlineatus,Microtus ochrogaster,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Monodelphis_domestica": [
+159.15818,
+"43179,13616,Ictidomys tridecemlineatus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Ictidomys_tridecemlineatus|Mus_caroli": [
+69.81511,
+"43179,10089,Ictidomys tridecemlineatus,Mus caroli,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Mus_musculus": [
+69.81511,
+"43179,10090,Ictidomys tridecemlineatus,Mus musculus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Mus_pahari": [
+69.81511,
+"43179,10093,Ictidomys tridecemlineatus,Mus pahari,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Nannospalax_galili": [
+69.81511,
+"43179,1026970,Ictidomys tridecemlineatus,Nannospalax galili,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Ornithorhynchus_anatinus": [
+181.19192,
+"43179,9258,Ictidomys tridecemlineatus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Ictidomys_tridecemlineatus|Oryctolagus_cuniculus": [
+75.43196,
+"43179,9986,Ictidomys tridecemlineatus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Ictidomys_tridecemlineatus|Peromyscus_maniculatus": [
+69.81511,
+"43179,10042,Ictidomys tridecemlineatus,Peromyscus maniculatus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Phyllostomus_discolor": [
+89.48067,
+"43179,89673,Ictidomys tridecemlineatus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Ictidomys_tridecemlineatus|Psammomys_obesus": [
+69.81511,
+"43179,48139,Ictidomys tridecemlineatus,Psammomys obesus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Rattus_norvegicus": [
+69.81511,
+"43179,10116,Ictidomys tridecemlineatus,Rattus norvegicus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Rattus_rattus": [
+69.81511,
+"43179,10117,Ictidomys tridecemlineatus,Rattus rattus,31,68.734387500012,64.15263606994,73.316138930085,69.81511"
+],
+"Ictidomys_tridecemlineatus|Sus_scrofa": [
+89.48067,
+"43179,9823,Ictidomys tridecemlineatus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Jaculus_jaculus|Loxodonta_africana": [
+96.97232,
+"51337,9785,Jaculus jaculus,Loxodonta africana,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Jaculus_jaculus|Macaca_mulatta": [
+83.51396,
+"51337,9544,Jaculus jaculus,Macaca mulatta,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Jaculus_jaculus|Mastomys_coucha": [
+53.49318,
+"51337,35658,Jaculus jaculus,Mastomys coucha,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Meriones_unguiculatus": [
+53.49318,
+"51337,10047,Jaculus jaculus,Meriones unguiculatus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Mesocricetus_auratus": [
+53.49318,
+"51337,10036,Jaculus jaculus,Mesocricetus auratus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Microtus_ochrogaster": [
+53.49318,
+"51337,79684,Jaculus jaculus,Microtus ochrogaster,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Monodelphis_domestica": [
+159.15818,
+"51337,13616,Jaculus jaculus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Jaculus_jaculus|Mus_caroli": [
+53.49318,
+"51337,10089,Jaculus jaculus,Mus caroli,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Mus_musculus": [
+53.49318,
+"51337,10090,Jaculus jaculus,Mus musculus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Mus_pahari": [
+53.49318,
+"51337,10093,Jaculus jaculus,Mus pahari,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Nannospalax_galili": [
+53.49318,
+"51337,1026970,Jaculus jaculus,Nannospalax galili,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Ornithorhynchus_anatinus": [
+181.19192,
+"51337,9258,Jaculus jaculus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Jaculus_jaculus|Oryctolagus_cuniculus": [
+75.43196,
+"51337,9986,Jaculus jaculus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Jaculus_jaculus|Peromyscus_maniculatus": [
+53.49318,
+"51337,10042,Jaculus jaculus,Peromyscus maniculatus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Phyllostomus_discolor": [
+89.48067,
+"51337,89673,Jaculus jaculus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Jaculus_jaculus|Psammomys_obesus": [
+53.49318,
+"51337,48139,Jaculus jaculus,Psammomys obesus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Rattus_norvegicus": [
+53.49318,
+"51337,10116,Jaculus jaculus,Rattus norvegicus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Rattus_rattus": [
+53.49318,
+"51337,10117,Jaculus jaculus,Rattus rattus,28,53.493178621424,49.640727482046,57.345629760802,53.49318"
+],
+"Jaculus_jaculus|Sus_scrofa": [
+89.48067,
+"51337,9823,Jaculus jaculus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Loxodonta_africana|Macaca_mulatta": [
+96.97232,
+"9785,9544,Loxodonta africana,Macaca mulatta,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Mastomys_coucha": [
+96.97232,
+"9785,35658,Loxodonta africana,Mastomys coucha,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Meriones_unguiculatus": [
+96.97232,
+"9785,10047,Loxodonta africana,Meriones unguiculatus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Mesocricetus_auratus": [
+96.97232,
+"9785,10036,Loxodonta africana,Mesocricetus auratus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Microtus_ochrogaster": [
+96.97232,
+"9785,79684,Loxodonta africana,Microtus ochrogaster,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Monodelphis_domestica": [
+159.15818,
+"9785,13616,Loxodonta africana,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Loxodonta_africana|Mus_caroli": [
+96.97232,
+"9785,10089,Loxodonta africana,Mus caroli,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Mus_musculus": [
+96.97232,
+"9785,10090,Loxodonta africana,Mus musculus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Mus_pahari": [
+96.97232,
+"9785,10093,Loxodonta africana,Mus pahari,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Nannospalax_galili": [
+96.97232,
+"9785,1026970,Loxodonta africana,Nannospalax galili,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Ornithorhynchus_anatinus": [
+181.19192,
+"9785,9258,Loxodonta africana,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Loxodonta_africana|Oryctolagus_cuniculus": [
+96.97232,
+"9785,9986,Loxodonta africana,Oryctolagus cuniculus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Peromyscus_maniculatus": [
+96.97232,
+"9785,10042,Loxodonta africana,Peromyscus maniculatus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Phyllostomus_discolor": [
+96.97232,
+"9785,89673,Loxodonta africana,Phyllostomus discolor,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Psammomys_obesus": [
+96.97232,
+"9785,48139,Loxodonta africana,Psammomys obesus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Rattus_norvegicus": [
+96.97232,
+"9785,10116,Loxodonta africana,Rattus norvegicus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Rattus_rattus": [
+96.97232,
+"9785,10117,Loxodonta africana,Rattus rattus,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Loxodonta_africana|Sus_scrofa": [
+96.97232,
+"9785,9823,Loxodonta africana,Sus scrofa,24,96.972322924686,92.482666753266,101.46197909611,96.97232"
+],
+"Macaca_mulatta|Mastomys_coucha": [
+83.51396,
+"9544,35658,Macaca mulatta,Mastomys coucha,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Meriones_unguiculatus": [
+83.51396,
+"9544,10047,Macaca mulatta,Meriones unguiculatus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Mesocricetus_auratus": [
+83.51396,
+"9544,10036,Macaca mulatta,Mesocricetus auratus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Microtus_ochrogaster": [
+83.51396,
+"9544,79684,Macaca mulatta,Microtus ochrogaster,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Monodelphis_domestica": [
+159.15818,
+"9544,13616,Macaca mulatta,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Macaca_mulatta|Mus_caroli": [
+83.51396,
+"9544,10089,Macaca mulatta,Mus caroli,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Mus_musculus": [
+83.51396,
+"9544,10090,Macaca mulatta,Mus musculus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Mus_pahari": [
+83.51396,
+"9544,10093,Macaca mulatta,Mus pahari,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Nannospalax_galili": [
+83.51396,
+"9544,1026970,Macaca mulatta,Nannospalax galili,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Ornithorhynchus_anatinus": [
+181.19192,
+"9544,9258,Macaca mulatta,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Macaca_mulatta|Oryctolagus_cuniculus": [
+83.51396,
+"9544,9986,Macaca mulatta,Oryctolagus cuniculus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Peromyscus_maniculatus": [
+83.51396,
+"9544,10042,Macaca mulatta,Peromyscus maniculatus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Phyllostomus_discolor": [
+89.48067,
+"9544,89673,Macaca mulatta,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Macaca_mulatta|Psammomys_obesus": [
+83.51396,
+"9544,48139,Macaca mulatta,Psammomys obesus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Rattus_norvegicus": [
+83.51396,
+"9544,10116,Macaca mulatta,Rattus norvegicus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Rattus_rattus": [
+83.51396,
+"9544,10117,Macaca mulatta,Rattus rattus,75,83.51395605058,80.136695286752,86.891216814408,83.51396"
+],
+"Macaca_mulatta|Sus_scrofa": [
+89.48067,
+"9544,9823,Macaca mulatta,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mastomys_coucha|Meriones_unguiculatus": [
+24.24025,
+"35658,10047,Mastomys coucha,Meriones unguiculatus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Mastomys_coucha|Mesocricetus_auratus": [
+26.2172,
+"35658,10036,Mastomys coucha,Mesocricetus auratus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mastomys_coucha|Microtus_ochrogaster": [
+26.2172,
+"35658,79684,Mastomys coucha,Microtus ochrogaster,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mastomys_coucha|Monodelphis_domestica": [
+159.15818,
+"35658,13616,Mastomys coucha,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Mastomys_coucha|Mus_caroli": [
+9.70605,
+"35658,10089,Mastomys coucha,Mus caroli,13,9.7060544444708,8.8115379653364,10.600570923605,9.70605"
+],
+"Mastomys_coucha|Mus_musculus": [
+9.70605,
+"35658,10090,Mastomys coucha,Mus musculus,13,9.7060544444708,8.8115379653364,10.600570923605,9.70605"
+],
+"Mastomys_coucha|Mus_pahari": [
+9.70605,
+"35658,10093,Mastomys coucha,Mus pahari,13,9.7060544444708,8.8115379653364,10.600570923605,9.70605"
+],
+"Mastomys_coucha|Nannospalax_galili": [
+43.49987,
+"35658,1026970,Mastomys coucha,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Mastomys_coucha|Ornithorhynchus_anatinus": [
+181.19192,
+"35658,9258,Mastomys coucha,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Mastomys_coucha|Oryctolagus_cuniculus": [
+75.43196,
+"35658,9986,Mastomys coucha,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Mastomys_coucha|Peromyscus_maniculatus": [
+26.2172,
+"35658,10042,Mastomys coucha,Peromyscus maniculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mastomys_coucha|Phyllostomus_discolor": [
+89.48067,
+"35658,89673,Mastomys coucha,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mastomys_coucha|Psammomys_obesus": [
+24.24025,
+"35658,48139,Mastomys coucha,Psammomys obesus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Mastomys_coucha|Rattus_norvegicus": [
+13.27372,
+"35658,10116,Mastomys coucha,Rattus norvegicus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Mastomys_coucha|Rattus_rattus": [
+13.27372,
+"35658,10117,Mastomys coucha,Rattus rattus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Mastomys_coucha|Sus_scrofa": [
+89.48067,
+"35658,9823,Mastomys coucha,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Meriones_unguiculatus|Mesocricetus_auratus": [
+26.2172,
+"10047,10036,Meriones unguiculatus,Mesocricetus auratus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Meriones_unguiculatus|Microtus_ochrogaster": [
+26.2172,
+"10047,79684,Meriones unguiculatus,Microtus ochrogaster,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Meriones_unguiculatus|Monodelphis_domestica": [
+159.15818,
+"10047,13616,Meriones unguiculatus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Meriones_unguiculatus|Mus_caroli": [
+24.24025,
+"10047,10089,Meriones unguiculatus,Mus caroli,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Meriones_unguiculatus|Mus_musculus": [
+24.24025,
+"10047,10090,Meriones unguiculatus,Mus musculus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Meriones_unguiculatus|Mus_pahari": [
+24.24025,
+"10047,10093,Meriones unguiculatus,Mus pahari,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Meriones_unguiculatus|Nannospalax_galili": [
+43.49987,
+"10047,1026970,Meriones unguiculatus,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Meriones_unguiculatus|Ornithorhynchus_anatinus": [
+181.19192,
+"10047,9258,Meriones unguiculatus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Meriones_unguiculatus|Oryctolagus_cuniculus": [
+75.43196,
+"10047,9986,Meriones unguiculatus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Meriones_unguiculatus|Peromyscus_maniculatus": [
+26.2172,
+"10047,10042,Meriones unguiculatus,Peromyscus maniculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Meriones_unguiculatus|Phyllostomus_discolor": [
+89.48067,
+"10047,89673,Meriones unguiculatus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Meriones_unguiculatus|Psammomys_obesus": [
+6.35715,
+"10047,48139,Meriones unguiculatus,Psammomys obesus,1,3.33973,0,7.8525238955239,6.35715"
+],
+"Meriones_unguiculatus|Rattus_norvegicus": [
+24.24025,
+"10047,10116,Meriones unguiculatus,Rattus norvegicus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Meriones_unguiculatus|Rattus_rattus": [
+24.24025,
+"10047,10117,Meriones unguiculatus,Rattus rattus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Meriones_unguiculatus|Sus_scrofa": [
+89.48067,
+"10047,9823,Meriones unguiculatus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mesocricetus_auratus|Microtus_ochrogaster": [
+18.02785,
+"10036,79684,Mesocricetus auratus,Microtus ochrogaster,20,18.027849821544,15.578378266552,20.477321376537,18.02785"
+],
+"Mesocricetus_auratus|Monodelphis_domestica": [
+159.15818,
+"10036,13616,Mesocricetus auratus,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Mesocricetus_auratus|Mus_caroli": [
+26.2172,
+"10036,10089,Mesocricetus auratus,Mus caroli,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mesocricetus_auratus|Mus_musculus": [
+26.2172,
+"10036,10090,Mesocricetus auratus,Mus musculus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mesocricetus_auratus|Mus_pahari": [
+26.2172,
+"10036,10093,Mesocricetus auratus,Mus pahari,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mesocricetus_auratus|Nannospalax_galili": [
+43.49987,
+"10036,1026970,Mesocricetus auratus,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Mesocricetus_auratus|Ornithorhynchus_anatinus": [
+181.19192,
+"10036,9258,Mesocricetus auratus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Mesocricetus_auratus|Oryctolagus_cuniculus": [
+75.43196,
+"10036,9986,Mesocricetus auratus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Mesocricetus_auratus|Peromyscus_maniculatus": [
+19.44472,
+"10036,10042,Mesocricetus auratus,Peromyscus maniculatus,10,18.751940326082,14.426222211167,23.077658440997,19.44472"
+],
+"Mesocricetus_auratus|Phyllostomus_discolor": [
+89.48067,
+"10036,89673,Mesocricetus auratus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mesocricetus_auratus|Psammomys_obesus": [
+26.2172,
+"10036,48139,Mesocricetus auratus,Psammomys obesus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mesocricetus_auratus|Rattus_norvegicus": [
+26.2172,
+"10036,10116,Mesocricetus auratus,Rattus norvegicus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mesocricetus_auratus|Rattus_rattus": [
+26.2172,
+"10036,10117,Mesocricetus auratus,Rattus rattus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mesocricetus_auratus|Sus_scrofa": [
+89.48067,
+"10036,9823,Mesocricetus auratus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Microtus_ochrogaster|Monodelphis_domestica": [
+159.15818,
+"79684,13616,Microtus ochrogaster,Monodelphis domestica,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Microtus_ochrogaster|Mus_caroli": [
+26.2172,
+"79684,10089,Microtus ochrogaster,Mus caroli,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Microtus_ochrogaster|Mus_musculus": [
+26.2172,
+"79684,10090,Microtus ochrogaster,Mus musculus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Microtus_ochrogaster|Mus_pahari": [
+26.2172,
+"79684,10093,Microtus ochrogaster,Mus pahari,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Microtus_ochrogaster|Nannospalax_galili": [
+43.49987,
+"79684,1026970,Microtus ochrogaster,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Microtus_ochrogaster|Ornithorhynchus_anatinus": [
+181.19192,
+"79684,9258,Microtus ochrogaster,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Microtus_ochrogaster|Oryctolagus_cuniculus": [
+75.43196,
+"79684,9986,Microtus ochrogaster,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Microtus_ochrogaster|Peromyscus_maniculatus": [
+19.44472,
+"79684,10042,Microtus ochrogaster,Peromyscus maniculatus,10,18.751940326082,14.426222211167,23.077658440997,19.44472"
+],
+"Microtus_ochrogaster|Phyllostomus_discolor": [
+89.48067,
+"79684,89673,Microtus ochrogaster,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Microtus_ochrogaster|Psammomys_obesus": [
+26.2172,
+"79684,48139,Microtus ochrogaster,Psammomys obesus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Microtus_ochrogaster|Rattus_norvegicus": [
+26.2172,
+"79684,10116,Microtus ochrogaster,Rattus norvegicus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Microtus_ochrogaster|Rattus_rattus": [
+26.2172,
+"79684,10117,Microtus ochrogaster,Rattus rattus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Microtus_ochrogaster|Sus_scrofa": [
+89.48067,
+"79684,9823,Microtus ochrogaster,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Monodelphis_domestica|Mus_caroli": [
+159.15818,
+"13616,10089,Monodelphis domestica,Mus caroli,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Mus_musculus": [
+159.15818,
+"13616,10090,Monodelphis domestica,Mus musculus,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Mus_pahari": [
+159.15818,
+"13616,10093,Monodelphis domestica,Mus pahari,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Nannospalax_galili": [
+159.15818,
+"13616,1026970,Monodelphis domestica,Nannospalax galili,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Ornithorhynchus_anatinus": [
+181.19192,
+"13616,9258,Monodelphis domestica,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Monodelphis_domestica|Oryctolagus_cuniculus": [
+159.15818,
+"13616,9986,Monodelphis domestica,Oryctolagus cuniculus,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Peromyscus_maniculatus": [
+159.15818,
+"13616,10042,Monodelphis domestica,Peromyscus maniculatus,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Phyllostomus_discolor": [
+159.15818,
+"13616,89673,Monodelphis domestica,Phyllostomus discolor,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Psammomys_obesus": [
+159.15818,
+"13616,48139,Monodelphis domestica,Psammomys obesus,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Rattus_norvegicus": [
+159.15818,
+"13616,10116,Monodelphis domestica,Rattus norvegicus,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Rattus_rattus": [
+159.15818,
+"13616,10117,Monodelphis domestica,Rattus rattus,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Monodelphis_domestica|Sus_scrofa": [
+159.15818,
+"13616,9823,Monodelphis domestica,Sus scrofa,42,159.1581830164,152.24224520775,166.07412082505,159.15818"
+],
+"Mus_caroli|Mus_musculus": [
+4.18723,
+"10089,10090,Mus caroli,Mus musculus,11,4.1403529999993,3.5575119282027,4.7231940717959,4.18723"
+],
+"Mus_caroli|Mus_pahari": [
+6.49603,
+"10089,10093,Mus caroli,Mus pahari,10,6.4960331660341,5.8320129678721,7.160053364196,6.49603"
+],
+"Mus_caroli|Nannospalax_galili": [
+43.49987,
+"10089,1026970,Mus caroli,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Mus_caroli|Ornithorhynchus_anatinus": [
+181.19192,
+"10089,9258,Mus caroli,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Mus_caroli|Oryctolagus_cuniculus": [
+75.43196,
+"10089,9986,Mus caroli,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Mus_caroli|Peromyscus_maniculatus": [
+26.2172,
+"10089,10042,Mus caroli,Peromyscus maniculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mus_caroli|Phyllostomus_discolor": [
+89.48067,
+"10089,89673,Mus caroli,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mus_caroli|Psammomys_obesus": [
+24.24025,
+"10089,48139,Mus caroli,Psammomys obesus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Mus_caroli|Rattus_norvegicus": [
+13.27372,
+"10089,10116,Mus caroli,Rattus norvegicus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Mus_caroli|Rattus_rattus": [
+13.27372,
+"10089,10117,Mus caroli,Rattus rattus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Mus_caroli|Sus_scrofa": [
+89.48067,
+"10089,9823,Mus caroli,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mus_musculus|Mus_pahari": [
+6.49603,
+"10090,10093,Mus musculus,Mus pahari,10,6.4960331660341,5.8320129678721,7.160053364196,6.49603"
+],
+"Mus_musculus|Nannospalax_galili": [
+43.49987,
+"10090,1026970,Mus musculus,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Mus_musculus|Ornithorhynchus_anatinus": [
+181.19192,
+"10090,9258,Mus musculus,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Mus_musculus|Oryctolagus_cuniculus": [
+75.43196,
+"10090,9986,Mus musculus,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Mus_musculus|Peromyscus_maniculatus": [
+26.2172,
+"10090,10042,Mus musculus,Peromyscus maniculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mus_musculus|Phyllostomus_discolor": [
+89.48067,
+"10090,89673,Mus musculus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mus_musculus|Psammomys_obesus": [
+24.24025,
+"10090,48139,Mus musculus,Psammomys obesus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Mus_musculus|Rattus_norvegicus": [
+13.27372,
+"10090,10116,Mus musculus,Rattus norvegicus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Mus_musculus|Rattus_rattus": [
+13.27372,
+"10090,10117,Mus musculus,Rattus rattus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Mus_musculus|Sus_scrofa": [
+89.48067,
+"10090,9823,Mus musculus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mus_pahari|Nannospalax_galili": [
+43.49987,
+"10093,1026970,Mus pahari,Nannospalax galili,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Mus_pahari|Ornithorhynchus_anatinus": [
+181.19192,
+"10093,9258,Mus pahari,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Mus_pahari|Oryctolagus_cuniculus": [
+75.43196,
+"10093,9986,Mus pahari,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Mus_pahari|Peromyscus_maniculatus": [
+26.2172,
+"10093,10042,Mus pahari,Peromyscus maniculatus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Mus_pahari|Phyllostomus_discolor": [
+89.48067,
+"10093,89673,Mus pahari,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Mus_pahari|Psammomys_obesus": [
+24.24025,
+"10093,48139,Mus pahari,Psammomys obesus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Mus_pahari|Rattus_norvegicus": [
+13.27372,
+"10093,10116,Mus pahari,Rattus norvegicus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Mus_pahari|Rattus_rattus": [
+13.27372,
+"10093,10117,Mus pahari,Rattus rattus,71,19.43005423428,16.891101085274,21.969007383286,13.27372"
+],
+"Mus_pahari|Sus_scrofa": [
+89.48067,
+"10093,9823,Mus pahari,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Nannospalax_galili|Ornithorhynchus_anatinus": [
+181.19192,
+"1026970,9258,Nannospalax galili,Ornithorhynchus anatinus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Nannospalax_galili|Oryctolagus_cuniculus": [
+75.43196,
+"1026970,9986,Nannospalax galili,Oryctolagus cuniculus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Nannospalax_galili|Peromyscus_maniculatus": [
+43.49987,
+"1026970,10042,Nannospalax galili,Peromyscus maniculatus,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Nannospalax_galili|Phyllostomus_discolor": [
+89.48067,
+"1026970,89673,Nannospalax galili,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Nannospalax_galili|Psammomys_obesus": [
+43.49987,
+"1026970,48139,Nannospalax galili,Psammomys obesus,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Nannospalax_galili|Rattus_norvegicus": [
+43.49987,
+"1026970,10116,Nannospalax galili,Rattus norvegicus,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Nannospalax_galili|Rattus_rattus": [
+43.49987,
+"1026970,10117,Nannospalax galili,Rattus rattus,20,43.49987240991,39.392108443436,47.607636376383,43.49987"
+],
+"Nannospalax_galili|Sus_scrofa": [
+89.48067,
+"1026970,9823,Nannospalax galili,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Ornithorhynchus_anatinus|Oryctolagus_cuniculus": [
+181.19192,
+"9258,9986,Ornithorhynchus anatinus,Oryctolagus cuniculus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Ornithorhynchus_anatinus|Peromyscus_maniculatus": [
+181.19192,
+"9258,10042,Ornithorhynchus anatinus,Peromyscus maniculatus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Ornithorhynchus_anatinus|Phyllostomus_discolor": [
+181.19192,
+"9258,89673,Ornithorhynchus anatinus,Phyllostomus discolor,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Ornithorhynchus_anatinus|Psammomys_obesus": [
+181.19192,
+"9258,48139,Ornithorhynchus anatinus,Psammomys obesus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Ornithorhynchus_anatinus|Rattus_norvegicus": [
+181.19192,
+"9258,10116,Ornithorhynchus anatinus,Rattus norvegicus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Ornithorhynchus_anatinus|Rattus_rattus": [
+181.19192,
+"9258,10117,Ornithorhynchus anatinus,Rattus rattus,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Ornithorhynchus_anatinus|Sus_scrofa": [
+181.19192,
+"9258,9823,Ornithorhynchus anatinus,Sus scrofa,36,181.19191752502,168.09370425709,194.29013079294,181.19192"
+],
+"Oryctolagus_cuniculus|Peromyscus_maniculatus": [
+75.43196,
+"9986,10042,Oryctolagus cuniculus,Peromyscus maniculatus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Oryctolagus_cuniculus|Phyllostomus_discolor": [
+89.48067,
+"9986,89673,Oryctolagus cuniculus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Oryctolagus_cuniculus|Psammomys_obesus": [
+75.43196,
+"9986,48139,Oryctolagus cuniculus,Psammomys obesus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Oryctolagus_cuniculus|Rattus_norvegicus": [
+75.43196,
+"9986,10116,Oryctolagus cuniculus,Rattus norvegicus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Oryctolagus_cuniculus|Rattus_rattus": [
+75.43196,
+"9986,10117,Oryctolagus cuniculus,Rattus rattus,46,75.431957394801,72.145167258013,78.718747531589,75.43196"
+],
+"Oryctolagus_cuniculus|Sus_scrofa": [
+89.48067,
+"9986,9823,Oryctolagus cuniculus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Peromyscus_maniculatus|Phyllostomus_discolor": [
+89.48067,
+"10042,89673,Peromyscus maniculatus,Phyllostomus discolor,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Peromyscus_maniculatus|Psammomys_obesus": [
+26.2172,
+"10042,48139,Peromyscus maniculatus,Psammomys obesus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Peromyscus_maniculatus|Rattus_norvegicus": [
+26.2172,
+"10042,10116,Peromyscus maniculatus,Rattus norvegicus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Peromyscus_maniculatus|Rattus_rattus": [
+26.2172,
+"10042,10117,Peromyscus maniculatus,Rattus rattus,34,26.935891457094,24.147838773515,29.723944140673,26.2172"
+],
+"Peromyscus_maniculatus|Sus_scrofa": [
+89.48067,
+"10042,9823,Peromyscus maniculatus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Phyllostomus_discolor|Psammomys_obesus": [
+89.48067,
+"89673,48139,Phyllostomus discolor,Psammomys obesus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Phyllostomus_discolor|Rattus_norvegicus": [
+89.48067,
+"89673,10116,Phyllostomus discolor,Rattus norvegicus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Phyllostomus_discolor|Rattus_rattus": [
+89.48067,
+"89673,10117,Phyllostomus discolor,Rattus rattus,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Phyllostomus_discolor|Sus_scrofa": [
+79.30243,
+"89673,9823,Phyllostomus discolor,Sus scrofa,26,79.302427656045,76.162121279602,82.442734032487,79.30243"
+],
+"Psammomys_obesus|Rattus_norvegicus": [
+24.24025,
+"48139,10116,Psammomys obesus,Rattus norvegicus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Psammomys_obesus|Rattus_rattus": [
+24.24025,
+"48139,10117,Psammomys obesus,Rattus rattus,23,24.240254916627,21.11000272838,27.370507104874,24.24025"
+],
+"Psammomys_obesus|Sus_scrofa": [
+89.48067,
+"48139,9823,Psammomys obesus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Rattus_norvegicus|Rattus_rattus": [
+3.01177,
+"10116,10117,Rattus norvegicus,Rattus rattus,19,3.4918338255045,2.9136373241656,4.0700303268434,3.01177"
+],
+"Rattus_norvegicus|Sus_scrofa": [
+89.48067,
+"10116,9823,Rattus norvegicus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+],
+"Rattus_rattus|Sus_scrofa": [
+89.48067,
+"10117,9823,Rattus rattus,Sus scrofa,64,89.480669664156,86.018420156916,92.942919171395,89.48067"
+]
+}

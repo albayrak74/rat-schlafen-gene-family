@@ -1,0 +1,66 @@
+{
+ "Slfn3/4 type (GTPase-like) | Murinae (Rattus, Mus, Mastomys, Arvicanthis, Grammomys)": {
+  "age_My": 13.273720000000003,
+  "leaves": 8,
+  "P_ge2": 0.9995296697168973,
+  "P_1": 0.0004703302831026966,
+  "P_0": 0.0,
+  "mode": 2
+ },
+ "Slfn3/4 type (GTPase-like) | Muridae (Murinae, Acomys, gerbils)": {
+  "age_My": 24.24025,
+  "leaves": 11,
+  "P_ge2": 0.9934924002033289,
+  "P_1": 0.006507599796671396,
+  "P_0": 0.0,
+  "mode": 2
+ },
+ "Slfn3/4 type (GTPase-like) | Eumuroida (Muridae + Cricetidae)": {
+  "age_My": 26.217199999999995,
+  "leaves": 15,
+  "P_ge2": 0.9930729056857727,
+  "P_1": 0.00692709431422751,
+  "P_0": 0.0,
+  "mode": 2
+ },
+ "Slfn3/4 type (GTPase-like) | Rattus + Mus": {
+  "age_My": 13.273720000000003,
+  "leaves": 8,
+  "P_ge2": 0.9995296697168973,
+  "P_1": 0.0004703302831026966,
+  "P_0": 0.0,
+  "mode": 2
+ },
+ "Slfn1/2 type | Murinae (Rattus, Mus, Mastomys, Arvicanthis, Grammomys)": {
+  "age_My": 13.273720000000003,
+  "leaves": 8,
+  "P_ge2": 0.9997509474632179,
+  "P_1": 0.0002490525367819973,
+  "P_0": 0.0,
+  "mode": 2
+ },
+ "Slfn1/2 type | Muridae (Murinae, Acomys, gerbils)": {
+  "age_My": 24.24025,
+  "leaves": 11,
+  "P_ge2": 0.9993763591661301,
+  "P_1": 0.0006236408338698309,
+  "P_0": 0.0,
+  "mode": 2
+ },
+ "Slfn1/2 type | Eumuroida (Muridae + Cricetidae)": {
+  "age_My": 26.217199999999995,
+  "leaves": 15,
+  "P_ge2": 0.9982226749185785,
+  "P_1": 0.0017773250814212588,
+  "P_0": 0.0,
+  "mode": 2
+ },
+ "Slfn1/2 type | Rattus + Mus": {
+  "age_My": 13.273720000000003,
+  "leaves": 8,
+  "P_ge2": 0.9997509474632179,
+  "P_1": 0.0002490525367819973,
+  "P_0": 0.0,
+  "mode": 2
+ }
+}
