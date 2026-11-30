@@ -1,0 +1,258 @@
+IQ-TREE 2.0.7 built Apr  1 2024
+
+Input file name: albA.trim
+Type of analysis: tree reconstruction
+Random seed number: 1
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 72 sequences with 207 amino-acid sites
+Number of constant sites: 8 (= 3.86473% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 8 (= 3.86473% of all sites)
+Number of parsimony informative sites: 199
+Number of distinct site patterns: 206
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+F+R4
+
+State frequencies: (empirical counts from alignment)
+
+  pi(A) = 0.0522
+  pi(R) = 0.0421
+  pi(N) = 0.0325
+  pi(D) = 0.0556
+  pi(C) = 0.0358
+  pi(Q) = 0.0346
+  pi(E) = 0.0893
+  pi(G) = 0.0531
+  pi(H) = 0.0243
+  pi(I) = 0.0597
+  pi(L) = 0.0773
+  pi(K) = 0.0858
+  pi(M) = 0.0179
+  pi(F) = 0.0662
+  pi(P) = 0.0372
+  pi(S) = 0.0654
+  pi(T) = 0.0481
+  pi(W) = 0.0121
+  pi(Y) = 0.0324
+  pi(V) = 0.0783
+
+Model of rate heterogeneity: FreeRate with 4 categories
+Site proportion and rates:  (0.1008,0.1387) (0.2382,0.5219) (0.2990,0.9566) (0.3620,1.5903)
+
+ Category  Relative_rate  Proportion
+  1         0.1387         0.1008
+  2         0.5219         0.2382
+  3         0.9566         0.2990
+  4         1.5903         0.3620
+
+STARTING TREE
+-------------
+
+Log-likelihood of the tree: -16131.4744 (s.e. 608.9884)
+Unconstrained log-likelihood (without tree): -1102.4865
+Number of free parameters (#branches + #model parameters): 166
+Akaike information criterion (AIC) score: 32594.9487
+Corrected Akaike information criterion (AICc) score: 33981.0487
+Bayesian information criterion (BIC) score: 33148.1800
+
+Total tree length (sum of branch lengths): 32.9091
+Sum of internal branch lengths: 17.5329 (53.2767% of tree length)
+
+WARNING: 5 near-zero internal branches (<0.0048) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'Aan_13-like_280948' is drawn at root
+
++----Aan_13-like_280948
+|
+|                              +--Apl_13_327939
+|                           +--|
+|                           |  |  +--Cpu_13-like_808558
+|                           |  +--|
+|                           |     +--Sca_13-like_766097
+|                      +----|
+|                      |    +--Nme_13-like_271028
+|                   +**|
+|                   |  |        +--Hsa_SLFN14_123292
+|                   |  |     +--|
+|                   |  |     |  |  +--Mmu_Slfn14_159500
+|                   |  |     |  +--|
+|                   |  |     |     +--Rno_Slfn14_417054
+|                   |  |  +--|
+|                   |  |  |  +--Mdo_SLFN14_485576
+|                   |  +--|
+|                   |     |     +--Hsa_SLFN5_659412
+|                   |     |  +--|
+|                   |     |  |  |  +--Mmu_Slfn5_533643
+|                   |     |  |  +--|
+|                   |     |  |     +--Rno_Slfn5_417117
+|                   |     +--|
+|                   |        |     +--Hsa_SLFN12L_350759
+|                   |        |  +--|
+|                   |        |  |  +--Hsa_SLFN12_258052
+|                   |        +--|
+|                   |           |           +--Mmu_Slfn4_532724
+|                   |           |        +--|
+|                   |           |        |  +--Mmu_Slfn3_035539
+|                   |           |     +--|
+|                   |           |     |  |  +--Rno_Slfn4_417139
+|                   |           |     |  +--|
+|                   |           |     |     +--Rno_Slfn3_417186
+|                   |           |  +--|
+|                   |           |  |  |  +--Mmu_Slfn2_035538
+|                   |           |  |  +--|
+|                   |           |  |     +--Rno_Slfn2_100501
+|                   |           +--|
+|                   |              |  +--Mmu_Slfn1_035537
+|                   |              +--|
+|                   |                 +--Rno_Slfn1_406934
+|                +--|
+|                |  |     +---Hsa_SLFN11_689483
+|                |  |  +--|
+|                |  |  |  |  +--Hsa_SLFN13_291421
+|                |  |  |  +--|
+|                |  |  |     |     +--Mmu_Slfn9_533298
+|                |  |  |     |  +--|
+|                |  |  |     |  |  +--Mmu_Slfn8_853523
+|                |  |  |     +--|
+|                |  |  |        +--Rno_Slfn9_247060
+|                |  +--|
+|                |     +----Mdo_11-like_675422
+|             +--|
+|             |  |     +----Ema_9-like_857798
+|             |  |  +--|
+|             |  |  |  |  +--Ema_13-like_857578
+|             |  |  |  +--|
+|             |  |  |     +--Ppi_9-like_168409
+|             |  +--|
+|             |     |   +--Ema_13-like_858020
+|             |     +---|
+|             |         +--Ema_13-like_857792
+|          +--|
+|          |  |          +--Cmy_9_387016
+|          |  |     +----|
+|          |  |     |    +--Cpi_9_429067
+|          |  |  +--|
+|          |  |  |  +--------Pwa_13-like_082850
+|          |  +**|
+|          |     |  +--Cmy_13-like_387019
+|          |     +--|
+|          |        +--Cpi_SLFN14_429065
+|       +**|
+|       |  |        +--Aru_13-like_784707
+|       |  |     +--|
+|       |  |     |  +--Aru_11-like_784460
+|       |  |  +--|
+|       |  |  |  +----Pse_13-like_626498
+|       |  +--|
+|       |     +----Lch_11_353166
+|    +**|
+|    |  |  +-----Atr_13-like_445993
+|    |  +--|
+|    |     |          +---Hri_13-like_121783
+|    |     |       +--|
+|    |     |       |  +--Hri_9-like_122588
+|    |     |  +----|
+|    |     |  |    +--Hri_11-like_122586
+|    |     +--|
+|    |        +------Hri_9-like_124805
++----|
+|    |                +--Ara_13-like_901812
+|    |             +--|
+|    |             |  +--Ara_13-like_902277
+|    |          +--|
+|    |          |  +--Ara_13-like_902278
+|    |     +----|
+|    |     |    +--Ara_13-like_902276
+|    |  +--|
+|    |  |  |  +--Rty_9-like_468788
+|    |  |  +--|
+|    |  |     +--Sca2_13-like_669879
+|    +--|
+|       |  +--------Cmi_9_194839
+|       +--|
+|          |                                          +--Mdo_SLFNL1_182829
+|          |                                       +--|
+|          |                                       |  |     +--Rno_SLFNL1_019518
+|          |                                       |  |  +--|
+|          |                                       |  |  |  +--Mmu_SLFNL1_808238
+|          |                                       |  +--|
+|          |                                       |     +--Hsa_SLFNL1_539253
+|          |                                    +--|
+|          |                                    |  +--Oan_SLFNL1_770215
+|          |                                 +--|
+|          |                                 |  +--Cpi_SLFNL1_433268
+|          |                              +--|
+|          |                              |  +--Aca_SLFNL1_818875
+|          |                           +--|
+|          |                           |  +--Lch_SLFNL1_408287
+|          |       +-------------------|
+|          |       |                   +--Cmi_SLFNL1_893172
+|          +-------|
+|                  |                                +--Cpu_SAMD9L_795811
+|                  |                             +**|
+|                  |                             |  +--Mmu_SAMD9L_505089
+|                  +-----------------------------|
+|                                                |     +----Dre_SAMD9_099631
+|                                                |  +--|
+|                                                |  |  +----Lch_SAMD9L_408619
+|                                                +--|
+|                                                   +----Xtr_SAMD9L_950334
+|
+|     +----Asa_13-like_930990
+|  +--|
+|  |  |    +--Bbr_9-like_886428
+|  |  +----|
+|  |       +--Bbr_13-like_886440
++--|
+   +------Eel_13-like_387805
+
+Tree in newick format:
+
+(Aan_13-like_280948:0.5167871362,(((((((((Apl_13_327939:0.2336252360,(Cpu_13-like_808558:0.2083947423,Sca_13-like_766097:0.1672008655):0.0420665752):0.0762599601,Nme_13-like_271028:0.1865897706):0.5201034324,(((Hsa_SLFN14_123292:0.0741731525,(Mmu_Slfn14_159500:0.0185381032,Rno_Slfn14_417054:0.0292921763):0.1734349562):0.1159254106,Mdo_SLFN14_485576:0.2707601031):0.1985691216,((Hsa_SLFN5_659412:0.2561497711,(Mmu_Slfn5_533643:0.0845397111,Rno_Slfn5_417117:0.1324088318):0.2133929863):0.2357144801,((Hsa_SLFN12L_350759:0.1850879057,Hsa_SLFN12_258052:0.1203924107):0.1033961923,((((Mmu_Slfn4_532724:0.0137552256,Mmu_Slfn3_035539:0.0456215358):0.0996258662,(Rno_Slfn4_417139:0.0750774786,Rno_Slfn3_417186:0.0101860293):0.0744154796):0.1603114970,(Mmu_Slfn2_035538:0.0916369306,Rno_Slfn2_100501:0.1166048892):0.0459159899):0.1283588887,(Mmu_Slfn1_035537:0.1389449644,Rno_Slfn1_406934:0.0516521442):0.1732340258):0.2799522643):0.2067268548):0.1729648039):0.1177388705):0.0000030200,((Hsa_SLFN11_689483:0.3633284630,(Hsa_SLFN13_291421:0.2036927784,((Mmu_Slfn9_533298:0.0507060396,Mmu_Slfn8_853523:0.0565329260):0.0632140796,Rno_Slfn9_247060:0.1263012995):0.2918811858):0.0546555539):0.1553592771,Mdo_11-like_675422:0.4870729384):0.2238669697):0.0773409050,((Ema_9-like_857798:0.4676937890,(Ema_13-like_857578:0.1074350374,Ppi_9-like_168409:0.3263486217):0.2210616668):0.1040505124,(Ema_13-like_858020:0.1022532832,Ema_13-like_857792:0.0966717666):0.3847204056):0.3198614092):0.0576399509,(((Cmy_9_387016:0.0149461282,Cpi_9_429067:0.0773438486):0.4961194329,Pwa_13-like_082850:0.8728132419):0.0594222725,(Cmy_13-like_387019:0.0633780677,Cpi_SLFN14_429065:0.0403332189):0.3257405741):0.0000032601):0.3088281004,(((Aru_13-like_784707:0.1079285249,Aru_11-like_784460:0.0539230443):0.3195981538,Pse_13-like_626498:0.4864996911):0.2946144601,Lch_11_353166:0.5003646649):0.0627209924):0.0000033822,(Atr_13-like_445993:0.6111418427,(((Hri_13-like_121783:0.4341243327,Hri_9-like_122588:0.3146787588):0.2328727516,Hri_11-like_122586:0.0930977014):0.4974369093,Hri_9-like_124805:0.6581631085):0.3214469486):0.3559407063):0.0000036063,(((((Ara_13-like_901812:0.0275411552,Ara_13-like_902277:0.0612457394):0.0885218890,Ara_13-like_902278:0.0273562608):0.0842985503,Ara_13-like_902276:0.0172827145):0.4504340426,(Rty_9-like_468788:0.2711587137,Sca2_13-like_669879:0.2673944474):0.0539852334):0.3351766752,(Cmi_9_194839:0.8922878244,(((((((Mdo_SLFNL1_182829:0.1013555860,((Rno_SLFNL1_019518:0.0171395630,Mmu_SLFNL1_808238:0.0136063384):0.0482534458,Hsa_SLFNL1_539253:0.0651157738):0.1521250138):0.0292431278,Oan_SLFNL1_770215:0.2457163330):0.1113072493,Cpi_SLFNL1_433268:0.0405197692):0.0354177746,Aca_SLFNL1_818875:0.1591061634):0.1027364525,Lch_SLFNL1_408287:0.1361390533):0.2602160827,Cmi_SLFNL1_893172:0.0254882350):1.8312580365,((Cpu_SAMD9L_795811:0.3399710371,Mmu_SAMD9L_505089:0.2831639109):0.0000035057,((Dre_SAMD9_099631:0.5191611756,Lch_SAMD9L_408619:0.4775984812):0.2191509311,Xtr_SAMD9L_950334:0.4552301124):0.1369246235):2.6987464948):0.7619233052):0.3002641105):0.2357349280):0.4971735797,((Asa_13-like_930990:0.5134968693,(Bbr_9-like_886428:0.0189925188,Bbr_13-like_886440:0.0195963092):0.5246180109):0.1411381646,Eel_13-like_387805:0.6363635484):0.0677390731);
+
+
+USER TREES
+----------
+
+See AU.trees for trees with branch lengths.
+
+Tree      logL    deltaL  bp-RELL    p-KH     p-SH       c-ELW       p-AU
+-------------------------------------------------------------------------
+  1 -16085.17458       0   0.625 +  0.627 +      1 +     0.624 +    0.623 + 
+  2 -16088.05049  2.8759   0.375 +  0.373 +  0.373 +     0.376 +    0.377 + 
+
+deltaL  : logL difference from the maximal logl in the set.
+bp-RELL : bootstrap proportion using RELL method (Kishino et al. 1990).
+p-KH    : p-value of one sided Kishino-Hasegawa test (1989).
+p-SH    : p-value of Shimodaira-Hasegawa test (2000).
+c-ELW   : Expected Likelihood Weight (Strimmer & Rambaut 2002).
+p-AU    : p-value of approximately unbiased (AU) test (Shimodaira, 2002).
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+All tests performed 10000 resamplings using the RELL method.
+
+TIME STAMP
+----------
+
+Date and time: Mon Nov 30 05:44:17 2026
+Total CPU time used: 5.9 seconds (0h:0m:5s)
+Total wall-clock time used: 3.35 seconds (0h:0m:3s)
+

@@ -1,0 +1,33 @@
+{
+ "rows": [
+  [
+   "JTT+F+R4",
+   "JTT+F+R4 maximum-likelihood topology (SLFNL1 nested among cluster-type proteins)",
+   "-16085.17458",
+   "0",
+   "0.623"
+  ],
+  [
+   "JTT+F+R4",
+   "constrained: SLFNL1 sister to all cluster-type proteins",
+   "-16088.05049",
+   "2.8759",
+   "0.377"
+  ],
+  [
+   "LG+C20+F+G",
+   "JTT+F+R4 maximum-likelihood topology (SLFNL1 nested among cluster-type proteins)",
+   "-16159.23485",
+   "0",
+   "0.765"
+  ],
+  [
+   "LG+C20+F+G",
+   "constrained: SLFNL1 sister to all cluster-type proteins",
+   "-16165.51919",
+   "6.2843",
+   "0.235"
+  ]
+ ],
+ "note": "The maximum-likelihood topology is that of Fig. S1 (JTT+F+R4). A non-significant AU P value means that the constrained topology is not rejected."
+}
