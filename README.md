@@ -1,6 +1,6 @@
-# Computational reanalysis of the rat Schlafen gene family
+# Comparative genomics of Schlafen genes in jawed vertebrates and the rat
 
-Analysis code, derived results and figures for the manuscript by İrem Alkan and Mehmet Albayrak: *Computational reanalysis of the rat Schlafen gene family: corrected nomenclature, a jawed-vertebrate phylogeny and cell-type-dependent interferon induction*.
+Analysis code, derived results and figures for the manuscript by İrem Alkan and Mehmet Albayrak: *Comparative genomics of Schlafen genes in jawed vertebrates and the rat*.
 
 The November 2026 revision added three folders (`vertebrate_phylogeny/`, `requantification/`, `probe_mapping/`); they are described in the section *Revision (November 2026)* below. The machine-learning scripts (`c3_ml.py`, `c4_age_ml.py`) belong to an earlier version of the manuscript and are not used in the current one.
 
